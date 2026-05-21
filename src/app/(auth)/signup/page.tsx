@@ -31,7 +31,7 @@ export default function SignupPage() {
       <div className="w-full max-w-sm space-y-8">
         <div className="text-center">
           <h1 className="text-3xl font-bold tracking-tight">
-            Ink<span className="text-indigo-500">Flow</span>
+            Fla<span className="text-indigo-500">sh</span>
           </h1>
           <p className="mt-2 text-zinc-400 text-sm">Create your free account</p>
         </div>

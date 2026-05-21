@@ -12,7 +12,7 @@ import { toast } from "sonner";
 import { Check, Copy, AtSign, Link2 } from "lucide-react";
 
 const STYLES = ["Traditional", "Neo-Traditional", "Realism", "Watercolor", "Blackwork", "Japanese", "Geometric", "Fine Line", "Tribal", "New School"];
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://inkflow.app";
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://getflash.app";
 
 export default function OnboardingPage() {
   const router = useRouter();
@@ -80,7 +80,7 @@ export default function OnboardingPage() {
         {/* Header */}
         <div className="text-center">
           <h1 className="text-3xl font-bold tracking-tight">
-            Ink<span className="text-indigo-500">Flow</span>
+            Fla<span className="text-indigo-500">sh</span>
           </h1>
           <p className="mt-1 text-zinc-400 text-sm">Step {step} of 3</p>
           {/* Progress bar */}
@@ -113,7 +113,7 @@ export default function OnboardingPage() {
             <div className="space-y-2">
               <Label>Your booking URL</Label>
               <div className="flex items-center gap-2 bg-zinc-900 border border-zinc-700 rounded-md px-3 py-2 text-sm">
-                <span className="text-zinc-500">inkflow.app/</span>
+                <span className="text-zinc-500">getflash.app/</span>
                 <input
                   className="flex-1 bg-transparent outline-none text-white"
                   value={form.slug}
@@ -185,7 +185,7 @@ export default function OnboardingPage() {
             </div>
             <div className="rounded-lg bg-indigo-950/40 border border-indigo-800/50 p-4 text-sm text-indigo-300 space-y-1">
               <p className="font-medium text-indigo-200">No platform fees on deposits.</p>
-              <p className="text-indigo-400">Unlike other booking tools that take 10% of every deposit, InkFlow charges $0. Your deposit is yours.</p>
+              <p className="text-indigo-400">Unlike other booking tools that take 10% of every deposit, Flash charges $0. Your deposit is yours.</p>
             </div>
             <div className="rounded-lg bg-zinc-900 border border-zinc-800 p-4 text-sm space-y-1">
               <p className="font-medium">Connect Stripe to receive deposits</p>

@@ -95,7 +95,7 @@ export default async function ArtistPage({ params }: { params: Promise<{ slug: s
         )}
 
         <p className="text-center text-xs text-zinc-600 mt-12">
-          Powered by <span className="text-indigo-500">InkFlow</span>
+          Powered by <span className="text-indigo-500">Flash</span>
         </p>
       </div>
     </div>

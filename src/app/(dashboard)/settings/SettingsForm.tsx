@@ -10,7 +10,7 @@ import { toast } from "sonner";
 import { Copy, Check } from "lucide-react";
 import type { Profile } from "@/lib/supabase/types";
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://inkflow.app";
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://getflash.app";
 
 export default function SettingsForm({ profile }: { profile: Profile | null }) {
   const [loading, setLoading] = useState(false);
@@ -70,7 +70,7 @@ export default function SettingsForm({ profile }: { profile: Profile | null }) {
         <div className="space-y-1.5">
           <Label>Booking URL slug</Label>
           <div className="flex items-center gap-2 bg-zinc-800 border border-zinc-700 rounded-md px-3 py-2 text-sm">
-            <span className="text-zinc-500">inkflow.app/</span>
+            <span className="text-zinc-500">getflash.app/</span>
             <input
               className="flex-1 bg-transparent outline-none text-white"
               value={form.slug}

@@ -1,4 +1,4 @@
-# InkFlow
+# Flash
 
 Booking and deposit management for tattoo artists. Flat $29/month — zero platform fees on deposits.
 

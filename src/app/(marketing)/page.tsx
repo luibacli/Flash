@@ -12,7 +12,7 @@ export default function LandingPage() {
   return (
     <div className="min-h-screen bg-[#0a0a0a]">
       <nav className="flex items-center justify-between px-8 py-5 border-b border-zinc-900">
-        <span className="text-xl font-bold">Ink<span className="text-indigo-500">Flow</span></span>
+        <span className="text-xl font-bold">Fla<span className="text-indigo-500">sh</span></span>
         <div className="flex items-center gap-3">
           <Link href="/login">
             <Button variant="ghost" className="text-zinc-400 hover:text-white">Sign in</Button>
@@ -30,7 +30,7 @@ export default function LandingPage() {
           <span className="text-indigo-500">Focus on the art.</span>
         </h1>
         <p className="mt-6 text-xl text-zinc-400 max-w-xl mx-auto">
-          InkFlow gives tattoo artists a booking page, automatic deposit collection, and client reminders — in one tool.
+          Flash gives tattoo artists a booking page, automatic deposit collection, and client reminders — in one tool.
         </p>
         <div className="mt-8 flex items-center justify-center gap-4">
           <Link href="/signup">

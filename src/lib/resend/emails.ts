@@ -1,7 +1,7 @@
 import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
-const FROM = process.env.RESEND_FROM_EMAIL ?? "noreply@inkflow.app";
+const FROM = process.env.RESEND_FROM_EMAIL ?? "noreply@getflash.app";
 
 export async function sendBookingConfirmation({
   clientEmail,
@@ -36,7 +36,7 @@ export async function sendBookingConfirmation({
         <p><strong>Deposit paid:</strong> $${depositAmount}</p>
         <hr style="border-color:#27272a;margin:24px 0"/>
         <p style="color:#a1a1aa;font-size:14px">You'll receive a reminder 24 hours before your appointment. If you need to reschedule, contact your artist directly.</p>
-        <p style="color:#52525b;font-size:12px;margin-top:32px">Powered by InkFlow</p>
+        <p style="color:#52525b;font-size:12px;margin-top:32px">Powered by Flash</p>
       </div>
     `,
   });
@@ -75,7 +75,7 @@ export async function sendAppointmentReminder({
         <p><strong>Time:</strong> ${time}</p>
         <hr style="border-color:#27272a;margin:24px 0"/>
         <p style="color:#a1a1aa;font-size:14px">Please arrive on time and bring any reference images you'd like to discuss.</p>
-        <p style="color:#52525b;font-size:12px;margin-top:32px">Powered by InkFlow</p>
+        <p style="color:#52525b;font-size:12px;margin-top:32px">Powered by Flash</p>
       </div>
     `,
   });

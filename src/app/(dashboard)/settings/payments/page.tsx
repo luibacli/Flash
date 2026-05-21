@@ -83,7 +83,7 @@ export default async function PaymentsPage({ searchParams }: { searchParams: Pro
         <ul className="text-sm text-zinc-400 space-y-2">
           <li>• Client books and pays deposit via Stripe Checkout</li>
           <li>• Deposit lands directly in your Stripe account</li>
-          <li>• InkFlow charges <span className="text-white font-medium">$0 platform fee</span> on deposits</li>
+          <li>• Flash charges <span className="text-white font-medium">$0 platform fee</span> on deposits</li>
           <li>• Only Stripe's standard processing fee applies (~2.9% + $0.30)</li>
           <li>• Payouts go to your bank on Stripe's standard schedule</li>
         </ul>

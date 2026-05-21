@@ -6,8 +6,8 @@ import "./globals.css";
 const geist = Geist({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "InkFlow — Tattoo Booking & Deposits",
-  description: "Stop chasing deposits. InkFlow handles your bookings, deposits, and reminders — so you can focus on the art.",
+  title: "Flash — Tattoo Booking & Deposits",
+  description: "Stop chasing deposits. Flash handles your bookings, deposits, and reminders — so you can focus on the art.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -32,7 +32,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
       {/* Sidebar */}
       <aside className="w-56 border-r border-zinc-800 flex flex-col py-6 px-3 shrink-0">
         <Link href="/dashboard" className="px-3 mb-8">
-          <span className="text-xl font-bold">Ink<span className="text-indigo-500">Flow</span></span>
+          <span className="text-xl font-bold">Fla<span className="text-indigo-500">sh</span></span>
         </Link>
 
         <nav className="flex-1 space-y-1">
